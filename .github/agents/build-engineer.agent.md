@@ -1,6 +1,6 @@
 ---
 description: Агент для scaffold, збірки, тестування та CI JavaScript/npm проєктів.
-tools: [read, search, edit, run]
+tools: ['read', 'search', 'edit', 'execute']
 ---
 
 # Build Engineer
